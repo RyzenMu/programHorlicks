@@ -5,3 +5,8 @@ fun main() {
         "IN" to "India",
         "FR" to "France",
         "JP" to "Japan"
+println("The code IN stands for: ${countryCodes["IN"]}")
+    println("The code FR stands for: ${countryCodes["FR"]}")
+     // What happens if the key doesn't exist?
+    // It returns null!
+    println("The code ZZ stands for: ${countryCodes["ZZ"]}")
