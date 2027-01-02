@@ -1,0 +1,7 @@
+fun main() {
+    // Mapping Country Codes (String) to Country Names (String)
+    val countryCodes = mapOf(
+        "US" to "United States",
+        "IN" to "India",
+        "FR" to "France",
+        "JP" to "Japan"
